@@ -1,7 +1,3 @@
-#Libreria que permite activar sonido
-import time
-print("===Simulador de microtonos===")
-maximo_microtonos = 25
 
 ingresar a Github: Crear new
 Create a new
@@ -14,7 +10,6 @@ print("=== Registro de equipaje ===")
 total_equipaje = 0
 while total_equipaje <= 0:
     try:
-        entrada = input("¿Cuántos equipajes desea registrar?: ")
         total_equipaje = int(entrada)
         if total_equipaje <= 0:
             print("Cantidad inválida, ingrese un entero positivo para continuar")
@@ -26,13 +21,13 @@ while total_equipaje <= 0:
 #2 Ciclo de registro del equipaje
     for i in range(total_equipaje):
         print(f"Registro del equipaje {i+1} ---")
-        codigo_ticket = ""
+        codigo_ticket =input("Ingrese codigo de ticket (ej:
         while True:
             codigo_ticket = input("Ingrese codigo de ticket (ej: TK100)")
             #validar el largo del código
             if len(codigo_ticket) < 5:
                 print("Error, el código debe tener al menos 5 caracteres")
-                continue
+                ValueError:
             #validar que no tenga espacios
             tiene_espacios = False
             for caracter in codigo_ticket:
@@ -40,8 +35,6 @@ while total_equipaje <= 0:
                     tiene_espacios = True
             if tiene_espacios:
                 print("Error el código no debe incluir espacios")
-                continue
-            break
             #validación del peso
         peso = -1
         while peso <= 0:
@@ -58,15 +51,7 @@ while total_equipaje <= 0:
                 print("Clasificado como equipaje de bodega")
             else:
                 equipaje_cabina += 1
-                print("Clasificado como equipaje de cabina")
-    print("=============================================")
-    print(f"El avión transportará {equipaje_cabina} equipajes en Cabina y {equipaje_bodega} en Bodega")
-    print("=============================================")
-de python y agregar siguiente estructura escrita:
-Abrir Visual Estudio ConnectionAbortedError
-Crear carpeta con idea o nombre proyecto
-para crear o comenzar a trabajar en 
-un New File formato Python (Formato deseado)(formato escogido por el usuario)
+                print("Clasificado como equipaje de cabina" (Formato deseado)(formato escogido por el usuario)
 import(winsdo) import windsound
          ↑
       no escribir
@@ -131,35 +116,3 @@ while ejecutando:
         print("Saliendo del sistema.....")
     else:
         print("Opción fuera de rango. Por favor, elija número del 1 al 5")
-#Paso 2
-%java JuckeBox4
-
-Before sorting
-[Pink Moon:Nick Drake,Somersaut:Zero 7,Shiva
- Moon: Prem Joshua, Circles: BT, Deep Channel:
- Afro Cellts, Passenger:
- Headmix,listen:tahiti 80,listen:tahiti 80, listen:
- tahiti 80, listen: tahiti
- 80, circles: BT]
-
-#Paso 2
-After sorting UserWarningthe Song´s own
-compareTol)
-(sort by Title)
-[Circles: BT, Circles: BT, Deep Channel: Afro Celts,
- listen:
- taihity
- taihiti 80, Listen: tahiti 80, listen: tahiti 80,
- passenger:
- headmix, Pink Moon: Nick Drake, Shiva Moon:
- Prem joshua, Somer sault: Zero 0]
-
-After sorting UserWarningthe ArtistCompare
-Comparator (sort by artist name)
-[Deep Channel: Afro Celts, Circles: BT, Circules:
- BT, Passenger:
- headmix, Pink Moon: Nick Drake, Shiva Moon:
-  Prem Joshua, listen:
-  tahiti 80, listen: tahiti 80 zero 7]listen: tahiti 80, somersaut:
-]]
-]
